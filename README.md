@@ -12,8 +12,11 @@ This portfolio presents my skills, projects, education, and contact information.
 The portfolio website is built with:
 
 -**HTML5 —** page structure and content
+
 -**CSS3 —** responsive layout, dark theme, purple and blue accents, and animations
+
 -**JavaScript —** mobile navigation, current year in the footer, and contact form behavior
+
 - **Google Fonts —** Manrope and DM Mono typography
   
 **Portfolio project technologies featured on the site:**
