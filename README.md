@@ -19,7 +19,7 @@ The portfolio website is built with:
 
   
 **Portfolio project technologies featured on the site:**
-- **Testing: ** Manual Testing, Automation Testing, Test Case Design, Regression Testing
+- **Testing:** Manual Testing, Automation Testing, Test Case Design, Regression Testing
 - **Programming:**  Java
 - **Automation:** Selenium WebDriver, TestNG, Maven, Jenkins
 -**Tools:** Git, GitHub, Jira, Postman
