@@ -17,7 +17,6 @@ The portfolio website is built with:
 
 -**JavaScript —** mobile navigation, current year in the footer, and contact form behavior
 
-- **Google Fonts —** Manrope and DM Mono typography
   
 **Portfolio project technologies featured on the site:**
 - **Testing: ** Manual Testing, Automation Testing, Test Case Design, Regression Testing
